@@ -1,0 +1,26 @@
+[
+ [
+  "agents/models/ctm_fbi/ctm_fbi.vmdl",
+  "models/cycles_demo/physics/agents/ctm_fbi.vmdl"
+ ],
+ [
+  "agents/models/ctm_sas/ctm_sas.vmdl",
+  "models/cycles_demo/physics/agents/ctm_sas.vmdl"
+ ],
+ [
+  "agents/models/ctm_swat/ctm_swat_variante.vmdl",
+  "models/cycles_demo/physics/agents/ctm_swat_variante.vmdl"
+ ],
+ [
+  "agents/models/tm_phoenix/tm_phoenix.vmdl",
+  "models/cycles_demo/physics/agents/tm_phoenix.vmdl"
+ ],
+ [
+  "agents/models/tm_phoenix/tm_phoenix_variantf.vmdl",
+  "models/cycles_demo/physics/agents/tm_phoenix_variantf.vmdl"
+ ],
+ [
+  "agents/models/tm_phoenix/tm_phoenix_variantg.vmdl",
+  "models/cycles_demo/physics/agents/tm_phoenix_variantg.vmdl"
+ ]
+]

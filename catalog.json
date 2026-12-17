@@ -1,0 +1,149 @@
+[
+  {
+    "weapon": "AK47",
+    "label": "AUTOEXEC",
+    "stock": "weapons/models/ak47/materials/weapon_rif_ak47.vmat",
+    "custom": "models/cine_stage/gear_r2_729f5eac4b3bd2e6/cs_15ac21e01377.vmat",
+    "model": "weapons/models/ak47/weapon_rif_ak47.vmdl"
+  },
+  {
+    "weapon": "AK47",
+    "label": "Breakthrough",
+    "stock": "weapons/models/ak47/materials/weapon_rif_ak47.vmat",
+    "custom": "models/cine_stage/gear_r2_b784d6e662dff12c/cs_125c72881166.vmat",
+    "model": "weapons/models/ak47/weapon_rif_ak47.vmdl"
+  },
+  {
+    "weapon": "AK47",
+    "label": "Gold Arabesque",
+    "stock": "materials/models/weapons/v_models/rif_ak47/ak47.vmat",
+    "custom": "models/cine_stage/gear_r2_5dd9c55839bd3a40/cs_c289c346399a.vmat",
+    "model": "weapons/models/ak47/weapon_rif_ak47.vmdl"
+  },
+  {
+    "weapon": "AK47",
+    "label": "Point Disarray",
+    "stock": "materials/models/weapons/v_models/rif_ak47/ak47.vmat",
+    "custom": "models/cine_stage/gear_r2_7acc4d7d14df1d88/cs_bea8ad25b31a.vmat",
+    "model": "weapons/models/ak47/weapon_rif_ak47.vmdl"
+  },
+  {
+    "weapon": "AK47",
+    "label": "Steel Delta",
+    "stock": "materials/models/weapons/v_models/rif_ak47/ak47.vmat",
+    "custom": "models/cine_stage/gear_r2_bc4bf8b777c53ce5/cs_8336c7902e02.vmat",
+    "model": "weapons/models/ak47/weapon_rif_ak47.vmdl"
+  },
+  {
+    "weapon": "AK47",
+    "label": "Uncharted",
+    "stock": "materials/models/weapons/v_models/rif_ak47/ak47.vmat",
+    "custom": "models/cine_stage/gear_r2_140a527b0145968f/cs_24b0c8b50196.vmat",
+    "model": "weapons/models/ak47/weapon_rif_ak47.vmdl"
+  },
+  {
+    "weapon": "AWP",
+    "label": "Crakow!",
+    "stock": "weapons/models/awp/materials/weapon_snip_awp.vmat",
+    "custom": "models/cine_stage/gear_r2_ca60553525904945/cs_b7be4a27d122.vmat",
+    "model": "weapons/models/awp/weapon_snip_awp.vmdl"
+  },
+  {
+    "weapon": "DEAGLE",
+    "label": "Blaze",
+    "stock": "weapons/models/deagle/materials/weapon_pist_deagle.vmat",
+    "custom": "models/cine_stage/gear_r2_ebad3a7369315dff/cs_e366c3140e54.vmat",
+    "model": "weapons/models/deagle/weapon_pist_deagle.vmdl"
+  },
+  {
+    "weapon": "DEAGLE",
+    "label": "Blue Ply",
+    "stock": "materials/models/weapons/v_models/pist_deagle/pist_deagle.vmat",
+    "custom": "models/cine_stage/gear_r2_f950cf7db82ddad2/cs_8882feae6fe6.vmat",
+    "model": "weapons/models/deagle/weapon_pist_deagle.vmdl"
+  },
+  {
+    "weapon": "DEAGLE",
+    "label": "Eastern Enigma",
+    "stock": "weapons/models/deagle/materials/weapon_pist_deagle.vmat",
+    "custom": "models/cine_stage/gear_r2_d11b9fcde4924d5a/cs_97d68c741092.vmat",
+    "model": "weapons/models/deagle/weapon_pist_deagle.vmdl"
+  },
+  {
+    "weapon": "FAMAS",
+    "label": "2A2F",
+    "stock": "weapons/models/famas/materials/weapon_rif_famas.vmat",
+    "custom": "models/cine_stage/gear_r2_25fcd5e23f371026/cs_eb0105af181e.vmat",
+    "model": "weapons/models/famas/weapon_rif_famas.vmdl"
+  },
+  {
+    "weapon": "GLOCK18",
+    "label": "AXIA",
+    "stock": "weapons/models/glock18/materials/weapon_pist_glock.vmat",
+    "custom": "models/cine_stage/gear_r2_d9be95289315ab7e/cs_115dae9003c1.vmat",
+    "model": "weapons/models/glock18/weapon_pist_glock18.vmdl"
+  },
+  {
+    "weapon": "KARAMBIT",
+    "label": "Fade",
+    "stock": "weapons/models/knife/knife_karambit/materials/weapon_knife_karambit.vmat",
+    "custom": "models/cine_stage/gear_r2_8acdb6572985a6b8/cs_23c6d5d88a0e.vmat",
+    "model": "weapons/models/knife/knife_karambit/weapon_knife_karambit.vmdl"
+  },
+  {
+    "weapon": "M249",
+    "label": "Bock Blocks",
+    "stock": "weapons/models/m249/materials/weapon_mach_m249.vmat",
+    "custom": "models/cine_stage/gear_r2_84cf25a762fe1291/cs_864db44b5fe7.vmat",
+    "model": "weapons/models/m249/weapon_mach_m249.vmdl"
+  },
+  {
+    "weapon": "M249",
+    "label": "System Lock",
+    "stock": "materials/models/weapons/v_models/mach_m249para/m249.vmat",
+    "custom": "models/cine_stage/gear_r2_483be77142098827/cs_794f59d5abda.vmat",
+    "model": "weapons/models/m249/weapon_mach_m249.vmdl"
+  },
+  {
+    "weapon": "M4A1_SILENCER",
+    "label": "Cyrex",
+    "stock": "materials/models/weapons/v_models/rif_m4a1_s/rif_m4a1_s.vmat",
+    "custom": "models/cine_stage/gear_r2_ccb01508fbc92f4a/cs_bead25d8d270.vmat",
+    "model": "weapons/models/m4a1_silencer/weapon_rif_m4a1_silencer.vmdl"
+  },
+  {
+    "weapon": "MP5SD",
+    "label": "Acid Wash",
+    "stock": "materials/models/weapons/v_models/smg_mp5sd/smg_mp5sd.vmat",
+    "custom": "models/cine_stage/gear_r2_c94f4b46934f6fcf/cs_18af7cf527ee.vmat",
+    "model": "weapons/models/mp5sd/weapon_smg_mp5sd.vmdl"
+  },
+  {
+    "weapon": "OUTDOOR",
+    "label": "Tiger Tooth",
+    "stock": "weapons/models/knife/knife_outdoor/materials/weapon_knife_outdoor.vmat",
+    "custom": "models/cine_stage/gear_r2_d66635dbd1ae7d8f/cs_721bf0a2624b.vmat",
+    "model": "weapons/models/knife/knife_outdoor/weapon_knife_outdoor.vmdl"
+  },
+  {
+    "weapon": "OUTDOOR",
+    "label": "Ultraviolet",
+    "stock": "weapons/models/knife/knife_outdoor/materials/weapon_knife_outdoor.vmat",
+    "custom": "models/cine_stage/gear_r2_b52eb7ce96a9d4b0/cs_2352dcbd8993.vmat",
+    "model": "weapons/models/knife/knife_outdoor/weapon_knife_outdoor.vmdl"
+  },
+  {
+    "weapon": "SG556",
+    "label": "Cyrex",
+    "stock": "materials/models/weapons/v_models/rif_sg556/rif_sg556.vmat",
+    "custom": "models/cine_stage/gear_r2_6832ccb41fb45815/cs_e06d35b045a2.vmat",
+    "model": "weapons/models/sg556/weapon_rif_sg556.vmdl"
+  },
+  {
+    "weapon": "USP_SILENCER",
+    "label": "Blood Tiger",
+    "stock": "materials/models/weapons/v_models/pist_223/pist_223.vmat",
+    "custom": "models/cine_stage/gear_r2_fd83aa8f0d26e45e/cs_13d852ebbd5c.vmat",
+    "model": "weapons/models/usp_silencer/weapon_pist_usp_silencer.vmdl"
+  }
+]

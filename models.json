@@ -1,0 +1,510 @@
+{
+ "agents": [
+  [
+   "SAS",
+   "agents/models/ctm_sas/ctm_sas.vmdl"
+  ],
+  [
+   "Mae Jamison",
+   "agents/models/ctm_swat/ctm_swat_variante.vmdl"
+  ],
+  [
+   "FBI",
+   "agents/models/ctm_fbi/ctm_fbi.vmdl"
+  ],
+  [
+   "Phoenix",
+   "agents/models/tm_phoenix/tm_phoenix.vmdl"
+  ],
+  [
+   "Enforcer",
+   "agents/models/tm_phoenix/tm_phoenix_variantf.vmdl"
+  ],
+  [
+   "Slingshot",
+   "agents/models/tm_phoenix/tm_phoenix_variantg.vmdl"
+  ],
+  [
+   "'Blueberries' Buckshot | NSWC SEAL",
+   "agents/models/ctm_st6/ctm_st6_variantj.vmdl"
+  ],
+  [
+   "'Medium Rare' Crasswater | Guerrilla Warfare",
+   "agents/models/tm_jungle_raider/tm_jungle_raider_variantb2.vmdl"
+  ],
+  [
+   "'The Doctor' Romanov | Sabre",
+   "agents/models/tm_balkan/tm_balkan_varianth.vmdl"
+  ],
+  [
+   "'Two Times' McCoy | TACP Cavalry",
+   "agents/models/ctm_st6/ctm_st6_variantl.vmdl"
+  ],
+  [
+   "'Two Times' McCoy | USAF TACP",
+   "agents/models/ctm_st6/ctm_st6_variantm.vmdl"
+  ],
+  [
+   "1st Lieutenant Farlow | SWAT",
+   "agents/models/ctm_swat/ctm_swat_variantf.vmdl"
+  ],
+  [
+   "3rd Commando Company | KSK",
+   "agents/models/ctm_st6/ctm_st6_variantk.vmdl"
+  ],
+  [
+   "Arno The Overgrown | Guerrilla Warfare",
+   "agents/models/tm_jungle_raider/tm_jungle_raider_variantc.vmdl"
+  ],
+  [
+   "Aspirant | Gendarmerie Nationale",
+   "agents/models/ctm_gendarmerie/ctm_gendarmerie_variantd.vmdl"
+  ],
+  [
+   "B Squadron Officer | SAS",
+   "agents/models/ctm_sas/ctm_sas_variantf.vmdl"
+  ],
+  [
+   "Bio-Haz Specialist | SWAT",
+   "agents/models/ctm_swat/ctm_swat_varianth.vmdl"
+  ],
+  [
+   "Blackwolf | Sabre",
+   "agents/models/tm_balkan/tm_balkan_variantj.vmdl"
+  ],
+  [
+   "Bloody Darryl The Strapped | The Professionals",
+   "agents/models/tm_professional/tm_professional_varf5.vmdl"
+  ],
+  [
+   "Buckshot | NSWC SEAL",
+   "agents/models/ctm_st6/ctm_st6_variantg.vmdl"
+  ],
+  [
+   "Chef d'Escadron Rouchard | Gendarmerie Nationale",
+   "agents/models/ctm_gendarmerie/ctm_gendarmerie_variantc.vmdl"
+  ],
+  [
+   "Chem-Haz Capitaine | Gendarmerie Nationale",
+   "agents/models/ctm_gendarmerie/ctm_gendarmerie_variantb.vmdl"
+  ],
+  [
+   "Chem-Haz Specialist | SWAT",
+   "agents/models/ctm_swat/ctm_swat_variantj.vmdl"
+  ],
+  [
+   "Cmdr. Davida 'Goggles' Fernandez | SEAL Frogman",
+   "agents/models/ctm_diver/ctm_diver_varianta.vmdl"
+  ],
+  [
+   "Cmdr. Frank 'Wet Sox' Baroud | SEAL Frogman",
+   "agents/models/ctm_diver/ctm_diver_variantb.vmdl"
+  ],
+  [
+   "Col. Mangos Dabisi | Guerrilla Warfare",
+   "agents/models/tm_jungle_raider/tm_jungle_raider_variantd.vmdl"
+  ],
+  [
+   "Crasswater The Forgotten | Guerrilla Warfare",
+   "agents/models/tm_jungle_raider/tm_jungle_raider_variantb.vmdl"
+  ],
+  [
+   "D Squadron Officer | NZSAS",
+   "agents/models/ctm_sas/ctm_sas_variantg.vmdl"
+  ],
+  [
+   "Default CT Agent",
+   "agents/models/ctm_fbi/ctm_fbi_varianta.vmdl"
+  ],
+  [
+   "Default CT Agent",
+   "agents/models/ctm_fbi/ctm_fbi_variantc.vmdl"
+  ],
+  [
+   "Default CT Agent",
+   "agents/models/ctm_fbi/ctm_fbi_variantd.vmdl"
+  ],
+  [
+   "Default CT Agent",
+   "agents/models/ctm_fbi/ctm_fbi_variante.vmdl"
+  ],
+  [
+   "Default T Agent",
+   "agents/models/tm_leet/tm_leet_varianta.vmdl"
+  ],
+  [
+   "Default T Agent",
+   "agents/models/tm_leet/tm_leet_variantb.vmdl"
+  ],
+  [
+   "Default T Agent",
+   "agents/models/tm_leet/tm_leet_variantc.vmdl"
+  ],
+  [
+   "Default T Agent",
+   "agents/models/tm_leet/tm_leet_variantd.vmdl"
+  ],
+  [
+   "Default T Agent",
+   "agents/models/tm_leet/tm_leet_variante.vmdl"
+  ],
+  [
+   "Default T Agent",
+   "agents/models/tm_phoenix/tm_phoenix_varianta.vmdl"
+  ],
+  [
+   "Default T Agent",
+   "agents/models/tm_phoenix/tm_phoenix_variantb.vmdl"
+  ],
+  [
+   "Default T Agent",
+   "agents/models/tm_phoenix/tm_phoenix_variantc.vmdl"
+  ],
+  [
+   "Default T Agent",
+   "agents/models/tm_phoenix/tm_phoenix_variantd.vmdl"
+  ],
+  [
+   "Dragomir | Sabre",
+   "agents/models/tm_balkan/tm_balkan_variantf.vmdl"
+  ],
+  [
+   "Dragomir | Sabre Footsoldier",
+   "agents/models/tm_balkan/tm_balkan_variantl.vmdl"
+  ],
+  [
+   "Elite Trapper Solman | Guerrilla Warfare",
+   "agents/models/tm_jungle_raider/tm_jungle_raider_varianta.vmdl"
+  ],
+  [
+   "Getaway Sally | The Professionals",
+   "agents/models/tm_professional/tm_professional_varj.vmdl"
+  ],
+  [
+   "Ground Rebel  | Elite Crew",
+   "agents/models/tm_leet/tm_leet_variantg.vmdl"
+  ],
+  [
+   "John 'Van Healen' Kask | SWAT",
+   "agents/models/ctm_swat/ctm_swat_variantg.vmdl"
+  ],
+  [
+   "Jungle Rebel | Elite Crew",
+   "agents/models/tm_leet/tm_leet_variantj.vmdl"
+  ],
+  [
+   "Lieutenant 'Tree Hugger' Farlow | SWAT",
+   "agents/models/ctm_swat/ctm_swat_variantk.vmdl"
+  ],
+  [
+   "Lieutenant Rex Krikey | SEAL Frogman",
+   "agents/models/ctm_diver/ctm_diver_variantc.vmdl"
+  ],
+  [
+   "Little Kev | The Professionals",
+   "agents/models/tm_professional/tm_professional_varh.vmdl"
+  ],
+  [
+   "Lt. Commander Ricksaw | NSWC SEAL",
+   "agents/models/ctm_st6/ctm_st6_varianti.vmdl"
+  ],
+  [
+   "Markus Delrow | FBI HRT",
+   "agents/models/ctm_fbi/ctm_fbi_variantg.vmdl"
+  ],
+  [
+   "Maximus | Sabre",
+   "agents/models/tm_balkan/tm_balkan_varianti.vmdl"
+  ],
+  [
+   "Michael Syfers  | FBI Sniper",
+   "agents/models/ctm_fbi/ctm_fbi_varianth.vmdl"
+  ],
+  [
+   "Number K | The Professionals",
+   "agents/models/tm_professional/tm_professional_vari.vmdl"
+  ],
+  [
+   "Officer Jacques Beltram | Gendarmerie Nationale",
+   "agents/models/ctm_gendarmerie/ctm_gendarmerie_variante.vmdl"
+  ],
+  [
+   "Operator | FBI SWAT",
+   "agents/models/ctm_fbi/ctm_fbi_variantf.vmdl"
+  ],
+  [
+   "Osiris | Elite Crew",
+   "agents/models/tm_leet/tm_leet_varianth.vmdl"
+  ],
+  [
+   "Primeiro Tenente | Brazilian 1st Battalion",
+   "agents/models/ctm_st6/ctm_st6_variantn.vmdl"
+  ],
+  [
+   "Prof. Shahmat | Elite Crew",
+   "agents/models/tm_leet/tm_leet_varianti.vmdl"
+  ],
+  [
+   "Rezan The Ready | Sabre",
+   "agents/models/tm_balkan/tm_balkan_variantg.vmdl"
+  ],
+  [
+   "Rezan the Redshirt | Sabre",
+   "agents/models/tm_balkan/tm_balkan_variantk.vmdl"
+  ],
+  [
+   "Safecracker Voltzmann | The Professionals",
+   "agents/models/tm_professional/tm_professional_varg.vmdl"
+  ],
+  [
+   "Seal Team 6 Soldier | NSWC SEAL",
+   "agents/models/ctm_st6/ctm_st6_variante.vmdl"
+  ],
+  [
+   "Sergeant Bombson | SWAT",
+   "agents/models/ctm_swat/ctm_swat_varianti.vmdl"
+  ],
+  [
+   "Sir Bloody Darryl Royale | The Professionals",
+   "agents/models/tm_professional/tm_professional_varf3.vmdl"
+  ],
+  [
+   "Sir Bloody Loudmouth Darryl | The Professionals",
+   "agents/models/tm_professional/tm_professional_varf4.vmdl"
+  ],
+  [
+   "Sir Bloody Miami Darryl | The Professionals",
+   "agents/models/tm_professional/tm_professional_varf.vmdl"
+  ],
+  [
+   "Sir Bloody Silent Darryl | The Professionals",
+   "agents/models/tm_professional/tm_professional_varf1.vmdl"
+  ],
+  [
+   "Sir Bloody Skullhead Darryl | The Professionals",
+   "agents/models/tm_professional/tm_professional_varf2.vmdl"
+  ],
+  [
+   "Soldier | Phoenix",
+   "agents/models/tm_phoenix/tm_phoenix_varianth.vmdl"
+  ],
+  [
+   "Sous-Lieutenant Medic | Gendarmerie Nationale",
+   "agents/models/ctm_gendarmerie/ctm_gendarmerie_varianta.vmdl"
+  ],
+  [
+   "Special Agent Ava | FBI",
+   "agents/models/ctm_fbi/ctm_fbi_variantb.vmdl"
+  ],
+  [
+   "Street Soldier | Phoenix",
+   "agents/models/tm_phoenix/tm_phoenix_varianti.vmdl"
+  ],
+  [
+   "The Elite Mr. Muhlik | Elite Crew",
+   "agents/models/tm_leet/tm_leet_variantf.vmdl"
+  ],
+  [
+   "tm_leet_variantk",
+   "agents/models/tm_leet/tm_leet_variantk.vmdl"
+  ],
+  [
+   "Trapper Aggressor | Guerrilla Warfare",
+   "agents/models/tm_jungle_raider/tm_jungle_raider_variantf.vmdl"
+  ],
+  [
+   "Trapper | Guerrilla Warfare",
+   "agents/models/tm_jungle_raider/tm_jungle_raider_variantf2.vmdl"
+  ],
+  [
+   "Vypa Sista of the Revolution | Guerrilla Warfare",
+   "agents/models/tm_jungle_raider/tm_jungle_raider_variante.vmdl"
+  ]
+ ],
+ "knives": [
+  [
+   "Bayonet",
+   "bayonet"
+  ],
+  [
+   "Bowie",
+   "bowie"
+  ],
+  [
+   "Butterfly",
+   "butterfly"
+  ],
+  [
+   "Survival",
+   "canis"
+  ],
+  [
+   "Paracord",
+   "cord"
+  ],
+  [
+   "Classic",
+   "css"
+  ],
+  [
+   "Falchion",
+   "falchion"
+  ],
+  [
+   "Flip",
+   "flip"
+  ],
+  [
+   "Gut",
+   "gut"
+  ],
+  [
+   "Karambit",
+   "karambit"
+  ],
+  [
+   "Kukri",
+   "kukri"
+  ],
+  [
+   "M9 Bayonet",
+   "m9"
+  ],
+  [
+   "Navaja",
+   "navaja"
+  ],
+  [
+   "Nomad",
+   "outdoor"
+  ],
+  [
+   "Shadow Daggers",
+   "push"
+  ],
+  [
+   "Skeleton",
+   "skeleton"
+  ],
+  [
+   "Stiletto",
+   "stiletto"
+  ],
+  [
+   "Huntsman",
+   "tactical"
+  ],
+  [
+   "Talon",
+   "talon"
+  ],
+  [
+   "Ursus",
+   "ursus"
+  ]
+ ],
+ "portraits": [
+  81,
+  92,
+  67,
+  125,
+  130,
+  131,
+  87,
+  108,
+  101,
+  89,
+  90,
+  93,
+  88,
+  109,
+  79,
+  82,
+  95,
+  103,
+  139,
+  85,
+  78,
+  77,
+  97,
+  64,
+  65,
+  110,
+  107,
+  83,
+  68,
+  70,
+  71,
+  72,
+  114,
+  115,
+  116,
+  117,
+  118,
+  126,
+  127,
+  128,
+  129,
+  99,
+  105,
+  106,
+  143,
+  120,
+  94,
+  123,
+  98,
+  66,
+  141,
+  86,
+  74,
+  102,
+  75,
+  142,
+  80,
+  73,
+  121,
+  91,
+  122,
+  100,
+  104,
+  140,
+  84,
+  96,
+  137,
+  138,
+  134,
+  135,
+  136,
+  132,
+  76,
+  69,
+  133,
+  119,
+  124,
+  112,
+  113,
+  111
+ ],
+ "knife_defs": [
+  500,
+  514,
+  515,
+  518,
+  517,
+  503,
+  512,
+  505,
+  506,
+  507,
+  526,
+  508,
+  520,
+  521,
+  516,
+  525,
+  522,
+  509,
+  523,
+  519
+ ]
+}

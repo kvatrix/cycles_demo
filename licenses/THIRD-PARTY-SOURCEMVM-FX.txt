@@ -1,0 +1,14 @@
+SourceMVM compiled particle resources
+
+Upstream release: SourceMVM v0.4.3
+https://github.com/Wockstajit/SourceMVM/releases/tag/v0.4.3
+Upstream source: https://github.com/Wockstajit/SourceMVM
+
+This build embeds 727 compiled resources from the publisher's particle pack.
+Publisher checksums, resource hashes and dependency provenance are recorded in
+artifacts/sourcemvm-corrections-20261206/particles-pack-manifest.json.
+
+The SourceMVM MIT notices accompanying this build apply to the corresponding
+authored code and native light definitions. They do not relicense converted
+third-party game artwork in the compiled pack. Original game assets retain their
+respective ownership. Upstream describes this distinction in FX/README.md.
